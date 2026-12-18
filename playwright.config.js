@@ -20,6 +20,7 @@ export default defineConfig({
   expect: {
     timeout: 5*1000,
   },
+  workers: 2,
   /* Configure projects for major browsers */
   projects: [
     {
