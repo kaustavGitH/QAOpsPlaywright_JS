@@ -1,6 +1,6 @@
-const { PageManager } = require('../pages/PageManager');
+const { PageManager } = require('../../pages/PageManager');
 const { test, expect, request } = require('@playwright/test');
-const { ApiUtils } = require('../utils/ApiUtils');
+const { ApiUtils } = require('../../utils/ApiUtils');
 const loginPayload = { email: "steve.rogers102@outlook.com", password: "steveRogers1#" };
 const bookingPayload = {customerName:"Steve Rogers",customerEmail:"steve.rogers102@outlook.com",customerPhone:"8451230698",quantity:1,eventId:51};
 let authenticationToken;

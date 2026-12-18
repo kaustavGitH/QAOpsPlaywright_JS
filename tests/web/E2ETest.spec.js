@@ -1,5 +1,5 @@
-const { PageManager } = require('../pages/PageManager');
-const { customTest } = require('../utils/Fixture');
+const { PageManager } = require('../../pages/PageManager');
+const { customTest } = require('../../utils/Fixture');
 
 customTest('EventHub e2e testing using custom fixtures', async({authenticatedPage, bookEvent, testDataForOrder})=>{
 

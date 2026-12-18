@@ -1,5 +1,5 @@
 const {test, expect} = require('@playwright/test');
-const { PageManager } = require('../pages/PageManager');
+const { PageManager } = require('../../pages/PageManager');
 
 test('@Smoke Login with existing customer', async({page})=>{
 
